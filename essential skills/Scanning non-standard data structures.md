@@ -1,10 +1,12 @@
 # **Scanning Non-Standard Data Structures**
 
-<br>**Platform:** PortSwigger Web Security Academy</br> 
-<br>**Category:** Authentication / Session Management / Input Validation</br> 
-<br>**Difficulty:** Practitioner<br/> 
-<br>**Date Solved:** 2026-11-30 <br/>
-<br>**Severity:** Critical<br/>
+- **Platform:** PortSwigger Web Security Academy
+- **Category:** Authentication / Session Management / Input Validation
+- **Difficulty:** Practitioner
+- **Date Solved:** 2026-11-30
+- **Severity:** Critical
+
+### **Summary**
 
 ### **Summary**
 
