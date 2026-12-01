@@ -1,6 +1,6 @@
 # Phase 1 Plan (v2, updated Dec 1, 2026)
 
-> Replaces the Sept 10 version (kept in git history). Phase 1 ends **Dec 12**. Hunting starts Dec 13.
+> Replaces the Sept 10 version (kept in git history - df2618457405f4062ad378d19a43b24799234058). Phase 1 ends **Dec 12**. Hunting starts Dec 13.
 
 ## 1. Dates
 
