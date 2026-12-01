@@ -1,3 +1,63 @@
+# UPDATE NOTE: Dec 1, 2026 (supersedes the Sept 10 timeline below)
+
+> The "must be done by mid-Oct" deadline and the checklist below are the original plan. This note is the current plan. Where the two disagree, this note wins.
+
+## 1. New dates
+| Item | Old | New |
+| --- | --- | --- |
+| Phase 1 deadline | mid-Oct | **Dec 12** |
+| VDP hunting block (paid-standard practice) | not scheduled | **Dec 13 - Jan 14** |
+| Paid-program hunting starts | not scheduled | **Jan 15** |
+| End of hunting window | "10K by mid 2027" | **Jun 30, 2027** |
+
+## 2. Scope changes (already decided, not reflected below)
+
+- **Dropped from training entirely:** HTTP request smuggling, web cache deception/poisoning, insecure deserialization (listed below as "Insecure desensitization", a typo), SSRF.
+- **Parked until after June:** Race Conditions labs 3-6. Labs 1-2 are done.
+- **Cold-execution drills cut to three:** Access Control, Business Logic, API Testing/BOLA. JWT, OAuth, MFA and race-condition cold-exec bars are no longer exit-gate items.
+- **Blog reading cut from 30 to 12 curated links.**
+- **CORS and WebSockets:** [confirm: done, dropped, or still open?]
+- **The "Critical but single exploitations" and "Chains" lists below are a hunt reference, not Phase 1 checkboxes.** They get used on live targets in Phase 2, not ticked off as labs.
+
+## 3. Status corrections
+
+- Disclosed reports analyzed: **about 8, not 25+**. The earlier checkbox was wrong. Target stays 25+ by Dec 12 (about 2 a day with one transferable pattern each).
+- Cold-execution drills: **none passed yet.** The checklist boxes below are unchecked because none of them have been run under the time bar.
+- Recon pipeline: built and tested against vulnweb.com. Still needs a live run on a real in-scope target.
+
+## 4. Reduced Phase 1 exit gate (all true by Dec 12, or I log what's missing and start hunting anyway)
+
+- [ ] One timed cold-exec rep each on BAC, Business Logic, API/BOLA (no notes, 30-45 min bar)
+- [ ] One combined/unlabeled lab passed (Juice Shop)
+- [ ] 25+ disclosed reports logged with a pattern extracted from each
+- [ ] 12 curated blogs read
+- [ ] Recon stack tools (nuclei, subfinder, httpx, gau, LinkFinder) each run at least once with output understood
+- [ ] 2 report drafts written to the paid-standard checklist (verified impact, minimal PoC, severity per program rubric, no overclaiming)
+
+If a drill misses its bar, rerun it **once**, then move on. Hunting is where the remaining gap closes.
+
+## 5. Commitment (replaces the outcome promise)
+
+I promise effort, not a dollar figure.
+
+| Period | Hunting hours/week | Notes |
+| --- | --- | --- |
+| Dec 13 - Jan 14 | 60 | VDPs hunted as if paid |
+| Jan 15 - Jan 31 | 60 | Paid programs, no lectures yet |
+| Feb - Jun 30 | 30-35 | Lectures 4 days/week, 9-4; about 3 full days + 4 evenings |
+
+- At least **1 report per week on average**, each at paid standard, **submitted within 24 hours of confirming it**.
+- Hours are **logged hunting hours only**. Learning and prep don't count.
+- **Review every 4 weeks** (first one Jan 14): replace estimates with my own numbers (hours per valid finding, acceptance rate, average payout), then recompute.
+- Targets: **$20k stretch, $10k floor**, earned over the hunting window. Payouts can land after June. Estimated at about 80 hunting hours per accepted finding, which is a guess until the Jan 14 data replaces it.
+
+## 6. Replacing the last line of the original plan
+
+Old: "Each and every single aspect is built to lead me to 10K by mid 2027."
+New: "Each and every aspect is built to get me to hunt as many hours, with as clean reports, as I realistically can between Jan 15 and Jun 30. The outcome follows from the work."
+
+----
+
 # Timeline (these must be done by mid-oct)
 
 **Page created: september 10th 2026**
